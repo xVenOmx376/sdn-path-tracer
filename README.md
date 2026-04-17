@@ -60,7 +60,7 @@ h1 ping h2 -c 4
 
 Flow table:
 
-sh ovs-ofctl dump-flows s1
+sh ovs-ofctl -O OpenFlow13 dump-flows s1
 
 ---
 
